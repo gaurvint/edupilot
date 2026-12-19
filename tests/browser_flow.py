@@ -37,7 +37,7 @@ def exercise(playwright, directory):
         click("go:progress")
         assert "1 of 1 recalled" in page.inner_text("main")
         page.reload()
-        page.get_by_text("2", exact=True).first.wait_for()
+        assert page.locator(".goal strong").inner_text().split() == ["2", "/", "35"]
         click("go:quiz")
         page.select_option("#level", "write")
         click("start:quiz")
