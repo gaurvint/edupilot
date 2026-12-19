@@ -1,0 +1,374 @@
+[
+  {
+    "id": "distributed",
+    "title": "Distributed Systems",
+    "icon": "Network",
+    "kind": "Sample notes",
+    "color": 0,
+    "stats": {},
+    "exam": "",
+    "parts": [
+      {
+        "page": 1,
+        "text": "A vector clock records causal relationships among events using one logical counter for each process."
+      },
+      {
+        "page": 1,
+        "text": "Lamport clocks assign increasing timestamps to causally ordered events."
+      },
+      {
+        "page": 1,
+        "text": "A distributed snapshot captures process states and messages in transit to form a consistent global view."
+      },
+      {
+        "page": 1,
+        "text": "Eventual consistency means that replicas converge if updates stop and synchronization continues."
+      },
+      {
+        "page": 2,
+        "text": "Linearizability makes each completed operation appear to take effect at a single instant between invocation and response."
+      },
+      {
+        "page": 2,
+        "text": "A quorum is a set of participants whose responses are sufficient to make a decision."
+      },
+      {
+        "page": 2,
+        "text": "Two-phase commit asks participants to prepare before the coordinator communicates a final commit or abort decision."
+      },
+      {
+        "page": 2,
+        "text": "Replication keeps copies of data on multiple machines to improve availability or durability."
+      },
+      {
+        "page": 3,
+        "text": "Fault tolerance allows a service to continue operating despite specified component failures."
+      },
+      {
+        "page": 3,
+        "text": "A heartbeat is a periodic message that helps another node suspect a failure after a timeout."
+      },
+      {
+        "page": 3,
+        "text": "Leader election is the process of selecting a coordinator among participating nodes."
+      },
+      {
+        "page": 3,
+        "text": "Idempotence means that repeating an operation has the same intended effect as applying it once."
+      }
+    ],
+    "cards": [
+      {
+        "term": "vector clock",
+        "prompt": "A _____ records causal relationships among events using one logical counter for each process.",
+        "fact": "A vector clock records causal relationships among events using one logical counter for each process.",
+        "loc": 0
+      },
+      {
+        "term": "Lamport clocks",
+        "prompt": "_____ assign increasing timestamps to causally ordered events.",
+        "fact": "Lamport clocks assign increasing timestamps to causally ordered events.",
+        "loc": 1
+      },
+      {
+        "term": "distributed snapshot",
+        "prompt": "A _____ captures process states and messages in transit to form a consistent global view.",
+        "fact": "A distributed snapshot captures process states and messages in transit to form a consistent global view.",
+        "loc": 2
+      },
+      {
+        "term": "Eventual consistency",
+        "prompt": "_____ means that replicas converge if updates stop and synchronization continues.",
+        "fact": "Eventual consistency means that replicas converge if updates stop and synchronization continues.",
+        "loc": 3
+      },
+      {
+        "term": "Linearizability",
+        "prompt": "_____ makes each completed operation appear to take effect at a single instant between invocation and response.",
+        "fact": "Linearizability makes each completed operation appear to take effect at a single instant between invocation and response.",
+        "loc": 4
+      },
+      {
+        "term": "quorum",
+        "prompt": "A _____ is a set of participants whose responses are sufficient to make a decision.",
+        "fact": "A quorum is a set of participants whose responses are sufficient to make a decision.",
+        "loc": 5
+      },
+      {
+        "term": "Two-phase commit",
+        "prompt": "_____ asks participants to prepare before the coordinator communicates a final commit or abort decision.",
+        "fact": "Two-phase commit asks participants to prepare before the coordinator communicates a final commit or abort decision.",
+        "loc": 6
+      },
+      {
+        "term": "Replication",
+        "prompt": "_____ keeps copies of data on multiple machines to improve availability or durability.",
+        "fact": "Replication keeps copies of data on multiple machines to improve availability or durability.",
+        "loc": 7
+      },
+      {
+        "term": "Fault tolerance",
+        "prompt": "_____ allows a service to continue operating despite specified component failures.",
+        "fact": "Fault tolerance allows a service to continue operating despite specified component failures.",
+        "loc": 8
+      },
+      {
+        "term": "heartbeat",
+        "prompt": "A _____ is a periodic message that helps another node suspect a failure after a timeout.",
+        "fact": "A heartbeat is a periodic message that helps another node suspect a failure after a timeout.",
+        "loc": 9
+      },
+      {
+        "term": "Leader election",
+        "prompt": "_____ is the process of selecting a coordinator among participating nodes.",
+        "fact": "Leader election is the process of selecting a coordinator among participating nodes.",
+        "loc": 10
+      },
+      {
+        "term": "Idempotence",
+        "prompt": "_____ means that repeating an operation has the same intended effect as applying it once.",
+        "fact": "Idempotence means that repeating an operation has the same intended effect as applying it once.",
+        "loc": 11
+      }
+    ],
+    "overview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "pages": 3
+  },
+  {
+    "id": "database",
+    "title": "Database Management",
+    "icon": "Database",
+    "kind": "Sample notes",
+    "color": 1,
+    "stats": {},
+    "exam": "",
+    "parts": [
+      {
+        "page": 1,
+        "text": "A primary key is a unique, non-null identifier for each row of a relational table."
+      },
+      {
+        "page": 1,
+        "text": "A foreign key refers to a candidate key in a related table and helps maintain referential integrity."
+      },
+      {
+        "page": 1,
+        "text": "Normalization is the process of organizing relations to reduce redundancy and update anomalies."
+      },
+      {
+        "page": 1,
+        "text": "Atomicity ensures that a transaction either completes in full or has none of its changes applied."
+      },
+      {
+        "page": 2,
+        "text": "Durability ensures committed changes survive a system restart under the assumed failure model."
+      },
+      {
+        "page": 2,
+        "text": "Isolation prevents concurrent transactions from interfering beyond what their isolation level permits."
+      },
+      {
+        "page": 2,
+        "text": "An index is an auxiliary structure that can speed up reads at the cost of storage and extra write operations."
+      },
+      {
+        "page": 2,
+        "text": "An inner join returns only row pairs that satisfy the join condition."
+      },
+      {
+        "page": 3,
+        "text": "A deadlock is a circular wait in which transactions hold resources required by one another."
+      },
+      {
+        "page": 3,
+        "text": "A view is a named query that presents its result as a virtual table."
+      }
+    ],
+    "cards": [
+      {
+        "term": "primary key",
+        "prompt": "A _____ is a unique, non-null identifier for each row of a relational table.",
+        "fact": "A primary key is a unique, non-null identifier for each row of a relational table.",
+        "loc": 0
+      },
+      {
+        "term": "foreign key",
+        "prompt": "A _____ refers to a candidate key in a related table and helps maintain referential integrity.",
+        "fact": "A foreign key refers to a candidate key in a related table and helps maintain referential integrity.",
+        "loc": 1
+      },
+      {
+        "term": "Normalization",
+        "prompt": "_____ is the process of organizing relations to reduce redundancy and update anomalies.",
+        "fact": "Normalization is the process of organizing relations to reduce redundancy and update anomalies.",
+        "loc": 2
+      },
+      {
+        "term": "Atomicity",
+        "prompt": "_____ ensures that a transaction either completes in full or has none of its changes applied.",
+        "fact": "Atomicity ensures that a transaction either completes in full or has none of its changes applied.",
+        "loc": 3
+      },
+      {
+        "term": "Durability",
+        "prompt": "_____ ensures committed changes survive a system restart under the assumed failure model.",
+        "fact": "Durability ensures committed changes survive a system restart under the assumed failure model.",
+        "loc": 4
+      },
+      {
+        "term": "Isolation",
+        "prompt": "_____ prevents concurrent transactions from interfering beyond what their _____ level permits.",
+        "fact": "Isolation prevents concurrent transactions from interfering beyond what their isolation level permits.",
+        "loc": 5
+      },
+      {
+        "term": "index",
+        "prompt": "An _____ is an auxiliary structure that can speed up reads at the cost of storage and extra write operations.",
+        "fact": "An index is an auxiliary structure that can speed up reads at the cost of storage and extra write operations.",
+        "loc": 6
+      },
+      {
+        "term": "inner join",
+        "prompt": "An _____ returns only row pairs that satisfy the join condition.",
+        "fact": "An inner join returns only row pairs that satisfy the join condition.",
+        "loc": 7
+      },
+      {
+        "term": "deadlock",
+        "prompt": "A _____ is a circular wait in which transactions hold resources required by one another.",
+        "fact": "A deadlock is a circular wait in which transactions hold resources required by one another.",
+        "loc": 8
+      },
+      {
+        "term": "view",
+        "prompt": "A _____ is a named query that presents its result as a virtual table.",
+        "fact": "A view is a named query that presents its result as a virtual table.",
+        "loc": 9
+      }
+    ],
+    "overview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "pages": 3
+  },
+  {
+    "id": "os",
+    "title": "Operating Systems",
+    "icon": "Cpu",
+    "kind": "Sample notes",
+    "color": 2,
+    "stats": {},
+    "exam": "",
+    "parts": [
+      {
+        "page": 1,
+        "text": "A process is an instance of a running program with its own address space and execution state."
+      },
+      {
+        "page": 1,
+        "text": "A thread is a unit of execution that shares an address space with other units in the same process."
+      },
+      {
+        "page": 1,
+        "text": "A context switch saves one execution state and restores another so the processor can change tasks."
+      },
+      {
+        "page": 1,
+        "text": "Paging is a memory management technique that maps fixed-size virtual pages to physical frames."
+      },
+      {
+        "page": 2,
+        "text": "A page fault is an exception raised when a memory access cannot be served by the current page mapping."
+      },
+      {
+        "page": 2,
+        "text": "Round robin scheduling gives ready processes a time slice in cyclic order."
+      },
+      {
+        "page": 2,
+        "text": "A semaphore is a synchronization counter accessed through atomic wait and signal operations."
+      },
+      {
+        "page": 2,
+        "text": "A mutex is a lock that grants one owner exclusive access to a critical section."
+      }
+    ],
+    "cards": [
+      {
+        "term": "process",
+        "prompt": "A _____ is an instance of a running program with its own address space and execution state.",
+        "fact": "A process is an instance of a running program with its own address space and execution state.",
+        "loc": 0
+      },
+      {
+        "term": "thread",
+        "prompt": "A _____ is a unit of execution that shares an address space with other units in the same process.",
+        "fact": "A thread is a unit of execution that shares an address space with other units in the same process.",
+        "loc": 1
+      },
+      {
+        "term": "context switch",
+        "prompt": "A _____ saves one execution state and restores another so the processor can change tasks.",
+        "fact": "A context switch saves one execution state and restores another so the processor can change tasks.",
+        "loc": 2
+      },
+      {
+        "term": "Paging",
+        "prompt": "_____ is a memory management technique that maps fixed-size virtual pages to physical frames.",
+        "fact": "Paging is a memory management technique that maps fixed-size virtual pages to physical frames.",
+        "loc": 3
+      },
+      {
+        "term": "page fault",
+        "prompt": "A _____ is an exception raised when a memory access cannot be served by the current page mapping.",
+        "fact": "A page fault is an exception raised when a memory access cannot be served by the current page mapping.",
+        "loc": 4
+      },
+      {
+        "term": "Round robin scheduling",
+        "prompt": "_____ gives ready processes a time slice in cyclic order.",
+        "fact": "Round robin scheduling gives ready processes a time slice in cyclic order.",
+        "loc": 5
+      },
+      {
+        "term": "semaphore",
+        "prompt": "A _____ is a synchronization counter accessed through atomic wait and signal operations.",
+        "fact": "A semaphore is a synchronization counter accessed through atomic wait and signal operations.",
+        "loc": 6
+      },
+      {
+        "term": "mutex",
+        "prompt": "A _____ is a lock that grants one owner exclusive access to a critical section.",
+        "fact": "A mutex is a lock that grants one owner exclusive access to a critical section.",
+        "loc": 7
+      }
+    ],
+    "overview": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "pages": 2
+  }
+]
